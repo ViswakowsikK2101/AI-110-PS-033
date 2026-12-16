@@ -1,0 +1,48 @@
+{
+  "zones": [
+    "A",
+    "B",
+    "Q"
+  ],
+  "bins": [
+    {
+      "id": "F",
+      "zone": "A",
+      "type": "PICK_FACE",
+      "capacity": 100,
+      "aisle": 1,
+      "number": 1,
+      "temperature": "ambient",
+      "kg": 500
+    },
+    {
+      "id": "R",
+      "zone": "B",
+      "type": "RESERVE",
+      "capacity": 200,
+      "aisle": 2,
+      "number": 1,
+      "temperature": "ambient",
+      "kg": 500
+    },
+    {
+      "id": "Q",
+      "zone": "Q",
+      "type": "QUARANTINE",
+      "capacity": 200,
+      "aisle": 3,
+      "number": 1,
+      "temperature": "ambient",
+      "kg": 500
+    }
+  ],
+  "skus": [
+    {
+      "id": "TEA",
+      "home": "A",
+      "kg": 1,
+      "tracked": true,
+      "temperature": "ambient"
+    }
+  ]
+}

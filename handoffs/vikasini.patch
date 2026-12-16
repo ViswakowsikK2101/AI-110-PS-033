@@ -1,0 +1,28 @@
+diff --git a/warehouse/capacity.py b/warehouse/capacity.py
+new file mode 100644
+--- /dev/null
++++ b/warehouse/capacity.py
+@@ -0,0 +1,8 @@
++def units_to_place(pallet_units: int, free_units: int) -> int:
++    """Return how many pallet units this candidate bin can receive."""
++    if pallet_units <= 0 or free_units < 0:
++        raise ValueError("Expected positive pallet units and nonnegative space")
++    placed = min(pallet_units, free_units)
++    if 0 < pallet_units - placed < 10:
++        return 0
++    return placed
+diff --git a/tests/test_capacity.py b/tests/test_capacity.py
+new file mode 100644
+--- /dev/null
++++ b/tests/test_capacity.py
+@@ -0,0 +1,10 @@
++import unittest
++
++from warehouse.capacity import units_to_place
++
++
++class PalletTests(unittest.TestCase):
++    def test_split_boundaries(self):
++        for pallet, space, placed in [(45, 40, 0), (50, 40, 40), (40, 40, 40), (45, 0, 0)]:
++            with self.subTest(pallet=pallet, space=space):
++                self.assertEqual(units_to_place(pallet, space), placed)

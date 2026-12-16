@@ -1,0 +1,6 @@
+{"action":"ORDER","at":"2028-01-01T09:00:00","id":"O1","lines":[{"sku":"TEA","quantity":85}]}
+{"action":"CONFIRM","at":"2028-01-01T09:01:00","id":"O1"}
+{"action":"COUNT","at":"2028-01-01T09:02:00","bin":"F","sku":"TEA","quantity":74}
+{"action":"ADJUST","at":"2028-01-01T09:03:00","bin":"F","sku":"TEA"}
+{"action":"STOCK","at":"2028-01-01T09:04:00"}
+{"action":"AUDIT","at":"2028-01-01T09:05:00","sku":"TEA"}
